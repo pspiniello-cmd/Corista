@@ -1,0 +1,5 @@
+{
+  "name": "Tuning Fork A440",
+  "description": "A simple, precise 440Hz tuning reference and tuner for musicians.",
+  "requestFramePermissions": ["microphone"]
+}
